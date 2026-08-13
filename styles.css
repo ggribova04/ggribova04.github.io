@@ -1517,7 +1517,10 @@ a:focus-visible,
 }
 
 .education {
-  background: var(--paper);
+  background:
+    radial-gradient(circle at 12% 24%, rgba(113, 70, 255, 0.1), transparent 34%),
+    radial-gradient(circle at 92% 78%, rgba(113, 70, 255, 0.05), transparent 30%),
+    var(--paper);
 }
 
 .education-grid {
