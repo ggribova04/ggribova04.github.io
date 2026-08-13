@@ -27,8 +27,8 @@
           <small>ANGULAR · ASP.NET CORE · POSTGRESQL</small>
         </div>
       </div>
-      <header class="site-header shell is-on-hero">
-        <a class="wordmark" href="#top" aria-label="В начало страницы" aria-hidden="true" tabindex="-1">Грибова Елизавета</a>
+      <header class="site-header shell">
+        <a class="wordmark" href="#top" aria-label="В начало страницы">Грибова Елизавета</a>
         <nav aria-label="Основная навигация">
           <a href="#about">Обо мне</a>
           <a href="#projects">Проекты</a>
@@ -48,7 +48,16 @@
               <span class="hero-name-line">Елизавета</span>
               <span class="hero-name-line">Грибова</span>
             </h1>
-            <p class="hero-thesis">Создаю веб-приложения – от пользовательского интерфейса до серверной логики и работы с данными.</p>
+            <div class="hero-message">
+              <picture class="portrait-mobile">
+                <source srcset="./elizaveta-gribova.webp" type="image/webp" />
+                <img src="./elizaveta-gribova.png" width="1086" height="1448" alt="Портрет Грибовой Елизаветы" fetchpriority="high" />
+              </picture>
+              <div class="hero-message-bubble">
+                <p class="hero-message-name">FRONTEND-РАЗРАБОТЧИК</p>
+                <p class="hero-thesis"><strong>Создаю веб-приложения</strong> – от пользовательского интерфейса до серверной логики и работы с данными.</p>
+              </div>
+            </div>
             <div class="cta-row">
               <a class="button button--primary" href="#projects">Смотреть проекты
                 <span aria-hidden="true">→</span>
@@ -93,7 +102,7 @@
           </div>
           <div class="portrait-stage">
             <div class="portrait-halo" aria-hidden="true"></div>
-            <picture><source srcset="./elizaveta-gribova.webp" type="image/webp"/><img src="./elizaveta-gribova.png" width="640" height="640" alt="Портрет Грибовой Елизаветы" fetchpriority="high"/></picture>
+            <picture><source srcset="./elizaveta-gribova.webp" type="image/webp"/><img src="./elizaveta-gribova.png" width="1086" height="1448" alt="Портрет Грибовой Елизаветы" fetchpriority="high"/></picture>
             <div class="orbit orbit--one" aria-hidden="true"></div>
           </div>
         </div>
@@ -108,9 +117,9 @@
           <div class="about-grid">
             <h2>Соединяю интерфейсы,<br/>данные и<br/><em>бизнес-логику</em></h2>
             <div class="about-copy">
-              <p class="lead">Frontend-разработчик с трёхлетним опытом в собственных проектах и коммерческой разработке.</p>
-              <p>Создаю интерфейсы для систем с данными в реальном времени: видеопотоками, событиями и аналитикой.</p>
-              <p>Погружаюсь в бизнес-логику и реализую пользовательские сценарии – от интерфейса и клиентской логики до работы с данными, разрабатываю серверную логику и работаю с базами данных.</p>
+              <p class="lead">Frontend-разработчик с <strong>трёхлетним опытом</strong> в собственных проектах и <strong>коммерческой разработке</strong>.</p>
+              <p>Создаю интерфейсы для систем с <strong>данными в реальном времени</strong>: видеопотоками, событиями и аналитикой.</p>
+              <p>Погружаюсь в бизнес-логику и реализую пользовательские сценарии – от интерфейса и клиентской логики до работы с данными, <strong>разрабатываю серверную логику и работаю с базами данных</strong>.</p>
             </div>
           </div>
         </div>
@@ -183,13 +192,13 @@
                 <div class="project-role">
                   <span>Моя роль</span>
                   <strong>Frontend-разработчик</strong>
-                  <p>Развивала ключевые пользовательские сценарии диспетчерского интерфейса. Реализовала и доработала более 30 Angular-компонентов в ходе развития продукта от версии 0.4.x до 1.4.3.</p>
+                  <p>Развивала ключевые пользовательские сценарии диспетчерского интерфейса. Реализовала и доработала более 30 Angular-компонентов в ходе развития продукта от версии 0.4.0 до 1.4.8.</p>
                 </div>
 
                 <div class="project-features">
                   <h4>Ключевые функции</h4>
                   <ul>
-                    <li><b>Kanban и real-time.</b> Доски выездов и миссий с поиском, фильтрацией и обновлением статусов через Centrifugo.</li>
+                    <li><b>Канбан-доска и real-time.</b> Доски выездов и миссий с поиском, фильтрацией и обновлением статусов через Centrifugo.</li>
                     <li><b>Отчётность.</b> Отчёты по выездам и миссиям, фото, комментарии, отмены, закрытие и отправка на доработку.</li>
                     <li><b>История.</b> Поиск, фильтры, пагинация и экспорт истории выездов в XLSX.</li>
                     <li><b>Планирование.</b> Календарь миссий с режимами месяца, недели и дня, карточками и переходом к деталям.</li>
@@ -392,7 +401,7 @@
         <div class="shell">
           <p class="contact-label">ОТКРЫТА К ПРЕДЛОЖЕНИЯМ</p>
           <h2>Давайте обсудим<br/>продукт и <em>задачи команды</em></h2>
-          <p class="contact-intro">Рассматриваю предложения на позицию разработчика.</br>Открыта к любому формату работы: офис, гибрид удалённо.</p>
+          <p class="contact-intro">Рассматриваю предложения на позицию разработчика.</br>Открыта к любому формату работы: офис, гибрид, удалённо.</p>
           <a class="button button--secondary contact-resume" href="./elizaveta-gribova-resume.pdf" download aria-label="Скачать резюме Грибовой Елизаветы в PDF">Скачать резюме
             <span aria-hidden="true">↓</span>
           </a>

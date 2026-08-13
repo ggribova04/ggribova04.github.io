@@ -477,6 +477,11 @@ a:focus-visible,
   line-height: 1.45;
 }
 
+.hero-thesis strong,
+.about-copy strong {
+  font-weight: 720;
+}
+
 .cta-row {
   width: 100%;
   display: flex;
@@ -650,6 +655,22 @@ a:focus-visible,
 .hero-skills li:hover {
   transform: translateY(-3px);
   border-color: rgba(113, 70, 255, 0.68);
+}
+
+.hero-message {
+  display: contents;
+}
+
+.hero-message-bubble {
+  display: contents;
+}
+
+.hero-message-name {
+  display: none;
+}
+
+.portrait-mobile {
+  display: none;
 }
 
 .portrait-stage {
@@ -1968,6 +1989,30 @@ a:focus-visible,
     scroll-padding-top: 0;
   }
 
+  .intro-screen {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 20px;
+  }
+
+  .intro-core {
+    width: 100%;
+    max-width: 420px;
+    justify-self: center;
+    margin-inline: auto;
+  }
+
+  .intro-core strong {
+    width: 100%;
+    font-size: clamp(24px, 7.8vw, 32px);
+    letter-spacing: -0.04em;
+    text-align: center;
+  }
+
+  .intro-progress {
+    width: 100%;
+    margin-inline: 0;
+  }
+
   .about {
     scroll-margin-top: 120px;
   }
@@ -1992,8 +2037,12 @@ a:focus-visible,
   }
 
   .wordmark {
+    max-width: 220px;
     min-height: 40px;
     font-size: 14px;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
   }
 
   .header-contact {
@@ -2002,48 +2051,144 @@ a:focus-visible,
   }
 
   .hero {
-    min-height: 1030px;
+    height: auto;
+    min-height: 100svh;
     padding-top: 112px;
+    background:
+      radial-gradient(78% 30% at 100% 15%, rgba(113, 70, 255, 0.13), transparent 72%),
+      radial-gradient(62% 24% at 82% 24%, rgba(33, 217, 232, 0.1), transparent 76%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.24), transparent 44%),
+      var(--canvas);
+  }
+
+  .hero .aurora--violet {
+    background: rgba(113, 70, 255, 0.09);
+  }
+
+  .hero .aurora--cyan {
+    background: rgba(33, 217, 232, 0.1);
+  }
+
+  .hero .grain {
+    display: none;
+  }
+
+  .hero::before {
+    inset: 112px 0 auto 38%;
+    height: 390px;
+    opacity: 0.1;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 26%, transparent 94%);
+    mask-image: linear-gradient(90deg, transparent, #000 26%, transparent 94%);
+  }
+
+  .hero-inner {
+    min-height: 0;
+    transform: none;
   }
 
   .hero-copy {
-    padding-top: 45px;
+    width: min(100%, 430px);
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 24px 0 70px;
   }
 
   .eyebrow {
-    gap: 10px;
-    font-size: 9px;
-    line-height: 1.35;
-  }
-
-  .cross {
-    width: 18px;
-    height: 18px;
-  }
-
-  .cross::before {
-    height: 18px;
-    left: 9px;
-  }
-
-  .cross::after {
-    width: 18px;
-    top: 9px;
+    display: none;
   }
 
   .hero h1 {
-    font-size: clamp(52px, 18vw, 76px);
-    margin-bottom: 24px;
+    display: none;
+  }
+
+  .hero-message {
+    order: 1;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 68px minmax(0, 1fr);
+    align-items: end;
+    gap: 11px;
+  }
+
+  .portrait-mobile {
+    width: 68px;
+    height: 68px;
+    display: block;
+    position: relative;
+    z-index: 2;
+    margin: 0 0 5px;
+    overflow: hidden;
+    border: 3px solid rgba(255, 253, 248, 0.92);
+    border-radius: 50%;
+    background: linear-gradient(145deg, rgba(113, 70, 255, 0.2), rgba(33, 217, 232, 0.14));
+    box-shadow:
+      0 0 0 1px rgba(113, 70, 255, 0.18),
+      0 12px 24px rgba(45, 31, 91, 0.14);
+  }
+
+  .portrait-mobile img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: 50% 10%;
+    transform: scale(1.5);
+    transform-origin: 50% 20%;
+  }
+
+  .hero-message-bubble {
+    display: block;
+    position: relative;
+    padding: 17px 18px 18px;
+    border: 1px solid rgba(113, 70, 255, 0.16);
+    border-radius: 20px 20px 20px 7px;
+    background: rgba(255, 253, 248, 0.9);
+    box-shadow: 0 15px 36px rgba(45, 31, 91, 0.09);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+  }
+
+  .hero-message-name {
+    display: block;
+    margin: 0 0 6px;
+    color: var(--ultraviolet-deep);
+    font-size: 10px;
+    font-weight: 720;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
   }
 
   .hero-thesis {
-    max-width: 340px;
-    font-size: 16px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: 15px;
+    line-height: 1.48;
+  }
+
+  .hero-message-bubble::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    left: -7px;
+    bottom: 13px;
+    border-left: 1px solid rgba(113, 70, 255, 0.16);
+    border-bottom: 1px solid rgba(113, 70, 255, 0.16);
+    background: rgba(255, 253, 248, 0.94);
+    transform: rotate(45deg);
   }
 
   .cta-row {
+    order: 4;
     flex-direction: column;
-    width: min(100%, 340px);
+    width: 100%;
   }
 
   .button {
@@ -2053,11 +2198,13 @@ a:focus-visible,
   }
 
   .availability {
+    order: 5;
     margin-top: 20px;
   }
 
   .hero-proof {
-    max-width: 340px;
+    order: 6;
+    max-width: none;
     grid-template-columns: 0.8fr 0.75fr 1.45fr;
     margin-top: 22px;
   }
@@ -2080,7 +2227,8 @@ a:focus-visible,
   }
 
   .hero-skills {
-    max-width: 340px;
+    order: 7;
+    max-width: none;
     margin-top: 24px;
   }
 
@@ -2095,38 +2243,7 @@ a:focus-visible,
   }
 
   .portrait-stage {
-    height: 450px;
-    right: -55px;
-    bottom: -90px;
-    opacity: 0.38;
-  }
-
-  .portrait-stage::before {
     display: none;
-  }
-
-  .portrait-stage::after {
-    width: 330px;
-    right: 2px;
-    top: 54px;
-  }
-
-  .portrait-stage picture {
-    width: 430px;
-    height: 520px;
-    right: -12px;
-    bottom: -40px;
-  }
-
-  .portrait-halo {
-    width: 390px;
-    height: 390px;
-    top: 40px;
-  }
-
-  .orbit--one {
-    width: 490px;
-    height: 300px;
   }
 
   .section {

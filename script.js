@@ -27,16 +27,20 @@
     education: "education",
     contacts: "contacts",
   };
+  const mobileHeaderQuery = window.matchMedia("(max-width: 640px)");
+  const wordmarkRevealScroll = 600;
   let updateRequested = false;
 
   const setWordmarkVisibility = (isOnHero) => {
-    header.classList.toggle("is-on-hero", isOnHero);
+    const shouldHideWordmark = isOnHero && !mobileHeaderQuery.matches;
+
+    header.classList.toggle("is-on-hero", shouldHideWordmark);
 
     if (!wordmark) {
       return;
     }
 
-    if (isOnHero) {
+    if (shouldHideWordmark) {
       wordmark.setAttribute("aria-hidden", "true");
       wordmark.setAttribute("tabindex", "-1");
     } else {
@@ -64,9 +68,10 @@
     const scrollPaddingTop =
       Number.parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) ||
       header.offsetHeight;
-    const heroBoundary = aboutSection
+    const sectionBoundary = aboutSection
       ? aboutSection.offsetTop - scrollPaddingTop
       : window.innerHeight;
+    const heroBoundary = Math.min(wordmarkRevealScroll, sectionBoundary);
     const isOnHero = window.scrollY < Math.max(0, heroBoundary);
     const viewportMarker = window.scrollY + Math.min(window.innerHeight * 0.36, 320);
     let currentSectionId = "top";
