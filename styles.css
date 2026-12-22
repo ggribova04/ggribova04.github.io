@@ -527,6 +527,10 @@ a {
     background 0.22s ease;
 }
 
+.cta-row .button {
+  height: 50px;
+}
+
 .button span {
   font-size: 22px;
   line-height: 1;
@@ -1810,7 +1814,6 @@ html:has(.viewer[open]) {
   }
   .hero-thesis { font-size: 16px; }
   .cta-row, .hero-proof, .hero-skills { margin-top: 14px; }
-  .cta-row .button { height: 50px; }
   .portrait-stage picture {
     width: min(60vw, 80svh);
     height: min(72vw, 96svh);
@@ -1957,10 +1960,11 @@ html:has(.viewer[open]) {
 @media (max-width: 640px) {
   :root {
     --mobile-section-padding: 74px;
+    --mobile-header-clearance: 136px;
   }
 
   .about {
-    scroll-margin-top: 120px;
+    scroll-margin-top: 0;
   }
 
   .intro-screen {
@@ -2158,9 +2162,22 @@ html:has(.viewer[open]) {
   }
 
   .cta-row {
-    order: 4;
-    flex-direction: column;
+    order: 6;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
     width: 100%;
+  }
+
+  .cta-row .button {
+    justify-content: center;
+    height: 44px;
+    padding-inline: clamp(6px, 2.5vw, 14px);
+    font-size: clamp(11px, 3.2vw, 15px);
+  }
+
+  .cta-row .button span {
+    display: none;
   }
 
   .button {
@@ -2170,7 +2187,7 @@ html:has(.viewer[open]) {
   }
 
   .hero-proof {
-    order: 6;
+    order: 4;
     max-width: none;
     grid-template-columns: minmax(78px, 0.75fr) 1.1fr 1.15fr;
     margin-top: 22px;
@@ -2310,9 +2327,8 @@ html:has(.viewer[open]) {
 
   .contact {
     min-height: max(760px, 100svh);
-    padding-top: var(--mobile-section-padding);
+    padding-top: var(--mobile-header-clearance);
     align-items: start;
-    scroll-margin-top: calc(120px - var(--mobile-section-padding));
   }
 
   .contact h2 {
