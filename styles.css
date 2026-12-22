@@ -169,7 +169,7 @@ a {
 .intro-core p {
   margin: 0 0 20px;
   color: var(--cyan);
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .intro-core strong {
@@ -205,7 +205,7 @@ a {
 
 .intro-core small {
   color: #e4def5;
-  font-size: 8px;
+  font-size: 12px;
 }
 
 .hero {
@@ -1955,6 +1955,10 @@ html:has(.viewer[open]) {
 }
 
 @media (max-width: 640px) {
+  :root {
+    --mobile-section-padding: 74px;
+  }
+
   .about {
     scroll-margin-top: 120px;
   }
@@ -2199,7 +2203,7 @@ html:has(.viewer[open]) {
   }
 
   .section {
-    padding: 74px 0;
+    padding: var(--mobile-section-padding) 0;
   }
 
   .section-kicker {
@@ -2306,6 +2310,9 @@ html:has(.viewer[open]) {
 
   .contact {
     min-height: max(760px, 100svh);
+    padding-top: var(--mobile-section-padding);
+    align-items: start;
+    scroll-margin-top: calc(120px - var(--mobile-section-padding));
   }
 
   .contact h2 {
