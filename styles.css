@@ -937,6 +937,11 @@ a {
   color: #e1ddf3;
 }
 
+.about p strong {
+  color: #fff;
+  font-weight: 700;
+}
+
 .about-cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1263,10 +1268,6 @@ html:has(.viewer[open]) {
   text-transform: uppercase;
 }
 
-.project-features ul {
-  margin-bottom: 30px;
-}
-
 .project-copy > strong {
   display: inline-block;
   margin-bottom: 26px;
@@ -1388,6 +1389,15 @@ html:has(.viewer[open]) {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
   font-size: 12px;
+}
+
+.skill-items.project-tags {
+  margin: 16px 0 0;
+}
+
+.project-tags span {
+  background: #e9e9eb;
+  color: #48484f;
 }
 
 .skill-group--primary .skill-items span,
@@ -2255,10 +2265,6 @@ html:has(.viewer[open]) {
     margin: 0;
     writing-mode: initial;
     transform: none;
-  }
-
-  .project-copy {
-    margin-bottom: 22px;
   }
 
   .project-copy:has(+ .project-gallery) {

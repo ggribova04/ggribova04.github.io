@@ -133,6 +133,7 @@ document.querySelectorAll(".project--case-study").forEach((project, index) => {
   const gallery = project.querySelector(".project-gallery");
   const copy = project.querySelector(".project-copy");
   const features = copy.querySelector(".project-features");
+  const tags = copy.querySelector(".project-tags");
   const heading = features.querySelector("h4");
   const list = heading.nextElementSibling;
   const toggle = document.createElement("button");
@@ -149,11 +150,11 @@ document.querySelectorAll(".project--case-study").forEach((project, index) => {
   function updateLayout() {
     if (mobileProjects.matches) {
       copy.after(gallery);
-      gallery.after(features);
+      gallery.after(features, tags);
       heading.replaceChildren(toggle);
     } else {
       copy.before(gallery);
-      copy.append(features);
+      copy.append(features, tags);
       heading.textContent = toggle.textContent;
     }
     setExpanded(!mobileProjects.matches);
