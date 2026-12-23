@@ -4,11 +4,35 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f6f3ec" />
-    <meta name="description" content="Портфолио Грибовой Елизаветы – Fullstack-разработчика с фокусом на frontend. Коммерческие веб-приложения, интерфейсы реального времени и fullstack-проекты." />
-    <meta property="og:title" content="Грибова Елизавета – Fullstack-разработчик" />
+    <meta name="author" content="Грибова Елизавета" />
+    <meta name="description" content="Грибова Елизавета – fullstack-разработчик. Angular, TypeScript, ASP.NET Core, PostgreSQL. Коммерческие продукты и собственные проекты." />
+    <meta property="og:title" content="Грибова Елизавета – fullstack-разработчик" />
     <meta property="og:description" content="Создаю веб-приложения на Angular и ASP.NET Core от прототипа до запуска." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ggribova04.github.io/" />
+    <meta property="og:image" content="https://ggribova04.github.io/images/og-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Грибова Елизавета – fullstack-разработчик. Angular, ASP.NET Core, PostgreSQL." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Грибова Елизавета – fullstack-разработчик" />
+    <meta name="twitter:description" content="Создаю веб-приложения на Angular и ASP.NET Core от прототипа до запуска." />
+    <meta name="twitter:image" content="https://ggribova04.github.io/images/og-preview.png" />
+    <meta name="twitter:image:alt" content="Грибова Елизавета – fullstack-разработчик. Angular, ASP.NET Core, PostgreSQL." />
+    <link rel="canonical" href="https://ggribova04.github.io/" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Грибова Елизавета",
+        "jobTitle": "Fullstack-разработчик",
+        "url": "https://ggribova04.github.io/",
+        "image": "https://ggribova04.github.io/elizaveta-gribova.webp",
+        "knowsAbout": ["Angular", "TypeScript", "JavaScript", "ASP.NET Core", "C#", "PostgreSQL", "WebRTC", "SignalR"]
+      }
+    </script>
     <title>Грибова Елизавета – Fullstack-разработчик</title>
     <link rel="icon" href="./favicon.svg" />
     <link rel="preload" href="./fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -65,8 +89,9 @@
             </div>
             <div class="hero-message">
               <picture class="portrait-mobile">
-                <source srcset="./elizaveta-gribova.webp" type="image/webp" />
-                <img src="./elizaveta-gribova.png" width="1086" height="1448" alt="Портрет Грибовой Елизаветы" fetchpriority="high" />
+                <source media="(max-width: 640px)" type="image/webp" srcset="./elizaveta-gribova-mobile.webp" width="288" height="384" />
+                <source type="image/webp" srcset="./elizaveta-gribova-768.webp 768w, ./elizaveta-gribova.webp 1224w" sizes="(max-width: 900px) 520px, (max-height: 900px) min(60vw, 80svh), (max-width: 1180px) 640px, 750px" />
+                <img src="./elizaveta-gribova.png" width="1224" height="1632" alt="Портрет Грибовой Елизаветы" fetchpriority="high" />
               </picture>
               <div class="hero-message-bubble">
                 <p class="eyebrow eyebrow--mobile">FULLSTACK-РАЗРАБОТЧИК</p>
@@ -91,7 +116,7 @@
               <a class="button button--primary" href="#projects">Смотреть проекты
                 <span aria-hidden="true">→</span>
               </a>
-              <a class="button button--secondary" href="./elizaveta-gribova-resume.pdf" target="_blank" rel="noopener" aria-label="Открыть резюме Елизаветы Грибовой в PDF в новой вкладке">Открыть резюме
+              <a class="button button--secondary" href="./elizaveta-gribova-resume.pdf" target="_blank" rel="noopener" aria-label="Открыть резюме Грибовой Елизаветы в PDF в новой вкладке">Открыть резюме
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
@@ -110,7 +135,11 @@
           </div>
           <div class="portrait-stage">
             <div class="portrait-halo" aria-hidden="true"></div>
-            <picture><source srcset="./elizaveta-gribova.webp" type="image/webp"/><img src="./elizaveta-gribova.png" width="1086" height="1448" alt="Портрет Грибовой Елизаветы" fetchpriority="high"/></picture>
+            <picture>
+              <source media="(max-width: 640px)" type="image/webp" srcset="./elizaveta-gribova-mobile.webp" width="288" height="384" />
+              <source type="image/webp" srcset="./elizaveta-gribova-768.webp 768w, ./elizaveta-gribova.webp 1224w" sizes="(max-width: 900px) 520px, (max-height: 900px) min(60vw, 80svh), (max-width: 1180px) 640px, 750px" />
+              <img src="./elizaveta-gribova.png" width="1224" height="1632" alt="Портрет Грибовой Елизаветы" fetchpriority="high" />
+            </picture>
             <div class="orbit orbit--one" aria-hidden="true"></div>
           </div>
         </div>
@@ -225,7 +254,7 @@
                   <span>Моя роль</span>
                   <strong>Frontend-разработчик</strong>
                   <ul>
-                    <li>Разработала и доработала <b>более 30 Angular-компонентов</b>.</li>
+                    <li>Разработала <b>более 30 Angular-компонентов</b>.</li>
                     <li>Реализовала <b>канбан-доски</b> с обновлением статусов через <b>WebSocket</b>.</li>
                     <li>Разработала <b>календарное планирование и аналитические панели</b> с фильтрацией данных.</li>
                     <li>Реализовала проверку фотоотчётов, возврат на доработку и <b>экспорт данных в XLSX</b>.</li>
@@ -572,7 +601,7 @@
         <div class="shell">
           <h2>Давайте<br/><em>познакомимся</em></h2>
           <p class="contact-intro">Рассматриваю предложения на позицию разработчика.<br>Открыта к любому формату работы: офис, гибрид, удалённо.</p>
-          <a class="button button--secondary contact-resume" href="./elizaveta-gribova-resume.pdf" target="_blank" rel="noopener" aria-label="Открыть резюме Елизаветы Грибовой в PDF в новой вкладке">Открыть резюме
+          <a class="button button--secondary contact-resume" href="./elizaveta-gribova-resume.pdf" target="_blank" rel="noopener" aria-label="Открыть резюме Грибовой Елизаветы в PDF в новой вкладке">Открыть резюме
             <span aria-hidden="true">↗</span>
           </a>
           <div class="contact-actions">

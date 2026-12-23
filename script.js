@@ -188,7 +188,7 @@ if (viewer && typeof viewer.showModal === "function") {
       const trigger = document.createElement("button");
       trigger.type = "button";
       trigger.className = "zoom-trigger";
-      trigger.setAttribute("aria-label", `Увеличить — ${screenshot.alt}`);
+      trigger.setAttribute("aria-label", `Увеличить – ${screenshot.alt}`);
       trigger.setAttribute("aria-haspopup", "dialog");
       screenshot.replaceWith(trigger);
       trigger.append(screenshot);

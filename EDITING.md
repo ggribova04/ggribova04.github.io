@@ -6,20 +6,20 @@
 
 Основные разделы отмечены идентификаторами:
 
-- `id="about"` — обо мне;
-- `id="experience"` — опыт;
-- `id="projects"` — проекты;
-- `id="skills"` — стек;
-- `id="education"` — образование;
-- `id="contacts"` — контакты.
+- `id="about"` – обо мне;
+- `id="experience"` – опыт;
+- `id="projects"` – проекты;
+- `id="skills"` – стек;
+- `id="education"` – образование;
+- `id="contacts"` – контакты.
 
 ## Фото и резюме
 
 Чтобы заменить файл без изменения кода, загрузите новый с тем же именем:
 
-- `elizaveta-gribova.webp` — основная фотография;
-- `elizaveta-gribova.png` — резервная фотография;
-- `elizaveta-gribova-resume.pdf` — резюме.
+- `elizaveta-gribova.webp` – основная фотография;
+- `elizaveta-gribova.png` – резервная фотография;
+- `elizaveta-gribova-resume.pdf` – резюме.
 
 ## Скриншоты проектов
 
