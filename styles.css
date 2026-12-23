@@ -654,9 +654,11 @@ a {
     border-color 0.22s ease;
 }
 
-.hero-skills li:hover {
-  transform: translateY(-3px);
-  border-color: rgba(113, 70, 255, 0.68);
+@media (min-width: 641px) and (hover: hover) {
+  .hero-skills li:hover {
+    transform: translateY(-3px);
+    border-color: rgba(113, 70, 255, 0.68);
+  }
 }
 
 .hero-message {
